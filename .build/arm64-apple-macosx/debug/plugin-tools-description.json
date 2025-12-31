@@ -1,0 +1,490 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+    "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili_PureLearnBilibili.bundle/AppIcon.png" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Resources/AppIcon.png"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili_PureLearnBilibili.bundle/AppIcon.png"
+        }
+      ]
+    },
+    "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili_PureLearnBilibili.bundle/Assets.xcassets" : {
+      "inputs" : [
+        {
+          "kind" : "directory",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Resources/Assets.xcassets"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "directory",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili_PureLearnBilibili.bundle/Assets.xcassets"
+        }
+      ]
+    }
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.PureLearnBilibili-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/sources",
+      "importPath" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Models/LearningFolder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Models/LearningItem.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/PureLearnBilibiliApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Util/BilibiliURL.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Util/Log.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Views/AddLinkSheet.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Views/EditTitleSheet.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Web/PlayerWebView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Web/PureLearnScripts.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/DerivedSources/resource_bundle_accessor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<PureLearnBilibili-arm64-apple-macosx26.0-debug.module-resources>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "PureLearnBilibili",
+      "moduleOutputPath" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/Modules/PureLearnBilibili.swiftmodule",
+      "objects" : [
+        "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/ContentView.swift.o",
+        "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/LearningFolder.swift.o",
+        "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/LearningItem.swift.o",
+        "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/PureLearnBilibiliApp.swift.o",
+        "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/BilibiliURL.swift.o",
+        "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/Log.swift.o",
+        "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/AddLinkSheet.swift.o",
+        "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/EditTitleSheet.swift.o",
+        "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/PlayerWebView.swift.o",
+        "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/PureLearnScripts.swift.o",
+        "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/resource_bundle_accessor.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+        "-module-cache-path",
+        "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "PureLearnBilibili_main",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-Xfrontend",
+        "-validate-tbd-against-ir=none",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "purelearnbilibili"
+      ],
+      "outputFileMapPath" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/LearningFolder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/LearningItem.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/PureLearnBilibiliApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/BilibiliURL.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/Log.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/AddLinkSheet.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/EditTitleSheet.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/PlayerWebView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/PureLearnScripts.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/Modules/PureLearnBilibili.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/ContentView.swift",
+        "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Models/LearningFolder.swift",
+        "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Models/LearningItem.swift",
+        "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/PureLearnBilibiliApp.swift",
+        "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Util/BilibiliURL.swift",
+        "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Util/Log.swift",
+        "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Views/AddLinkSheet.swift",
+        "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Views/EditTitleSheet.swift",
+        "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Web/PlayerWebView.swift",
+        "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Web/PureLearnScripts.swift",
+        "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/DerivedSources/resource_bundle_accessor.swift"
+      ],
+      "tempsPath" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "PureLearnBilibili" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "PureLearnBilibili",
+      "-package-name",
+      "purelearnbilibili",
+      "-c",
+      "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/ContentView.swift",
+      "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Models/LearningFolder.swift",
+      "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Models/LearningItem.swift",
+      "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/PureLearnBilibiliApp.swift",
+      "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Util/BilibiliURL.swift",
+      "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Util/Log.swift",
+      "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Views/AddLinkSheet.swift",
+      "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Views/EditTitleSheet.swift",
+      "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Web/PlayerWebView.swift",
+      "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Web/PureLearnScripts.swift",
+      "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/DerivedSources/resource_bundle_accessor.swift",
+      "-I",
+      "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+      "-module-cache-path",
+      "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "PureLearnBilibili_main",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-Xfrontend",
+      "-validate-tbd-against-ir=none",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "purelearnbilibili",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "PureLearnBilibili" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili-entitlement.plist"
+    },
+    "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Models/LearningFolder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Models/LearningItem.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/PureLearnBilibiliApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Util/BilibiliURL.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Util/Log.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Views/AddLinkSheet.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Views/EditTitleSheet.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Web/PlayerWebView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/Sources/PureLearnBilibili/Web/PureLearnScripts.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/DerivedSources/resource_bundle_accessor.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/sources"
+    },
+    "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/AddLinkSheet.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/BilibiliURL.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/EditTitleSheet.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/LearningFolder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/LearningItem.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/Log.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/PlayerWebView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/PureLearnBilibiliApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/PureLearnScripts.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.build/resource_bundle_accessor.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/PureLearnBilibili.product/Objects.LinkFileList"
+    },
+    "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/fucheng/Codes/PureLearnBilibili/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}
