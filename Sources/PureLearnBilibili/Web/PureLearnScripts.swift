@@ -73,7 +73,7 @@ enum PureLearnScripts {
           }
         }
 
-        function ensureStyle() {
+              function ensureStyle() {
           var id = 'purelearn-style';
           var el = document.getElementById(id);
           if (!el) {
@@ -81,9 +81,17 @@ enum PureLearnScripts {
             el.id = id;
             el.type = 'text/css';
             el.appendChild(document.createTextNode("__PURELEARN_CSS__"));
-            document.head && document.head.appendChild(el);
+                  (document.head || document.documentElement) && (document.head || document.documentElement).appendChild(el);
           }
         }
+
+              // 播放方式：播完暂停（尽量阻止自动切集/连播）
+              // 注意：B站内部实现可能变化，这里采用“尽早绑定 ended 捕获监听 + 立即 pause + 尝试阻断后续监听”的策略。
+              var pauseOnEndEnabled = true;
+              function setPauseOnEnd(enabled) {
+                pauseOnEndEnabled = (enabled !== false);
+                post('playMode', { mode: pauseOnEndEnabled ? 'pauseOnEnd' : 'default' });
+              }
 
         function setCleanMode(enabled) {
           try {
@@ -168,6 +176,28 @@ enum PureLearnScripts {
           if (v.__purelearnWired) return;
           v.__purelearnWired = true;
 
+                // 关键：ended 捕获阶段监听，尽量先于播放器逻辑执行。
+                // 如果 B站是通过 ended 事件触发“自动切集”，这里有机会拦住。
+                if (!v.__purelearnPauseOnEndWired) {
+                  v.__purelearnPauseOnEndWired = true;
+                  v.addEventListener('ended', function(e) {
+                    try {
+                      if (!pauseOnEndEnabled) return;
+                      // 先强制暂停（ended 后 currentTime 可能仍可读）
+                      v.pause();
+                      // 尝试阻断同目标后续监听
+                      if (e && typeof e.stopImmediatePropagation === 'function') {
+                        e.stopImmediatePropagation();
+                      }
+                      if (e && typeof e.stopPropagation === 'function') {
+                        e.stopPropagation();
+                      }
+                    } catch (_) {
+                      // 静默：不影响播放
+                    }
+                  }, true);
+                }
+
           v.addEventListener('timeupdate', function() { reportProgress(false); }, { passive: true });
           v.addEventListener('pause', function() { reportProgress(true); }, { passive: true });
           v.addEventListener('ended', function() { reportProgress(true); }, { passive: true });
@@ -223,8 +253,12 @@ enum PureLearnScripts {
         window.__purelearn__ = {
           setCleanMode: setCleanMode,
           extractPages: extractPages,
-          reportProgress: function() { reportProgress(true); }
+                reportProgress: function() { reportProgress(true); },
+                setPauseOnEnd: setPauseOnEnd
         };
+
+              // 默认：播完暂停
+              setPauseOnEnd(true);
 
         wireReady();
         post('installed', { ok: true });

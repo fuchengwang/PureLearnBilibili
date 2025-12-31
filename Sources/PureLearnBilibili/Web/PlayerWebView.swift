@@ -156,7 +156,9 @@ struct PlayerWebView: NSViewRepresentable {
         let js = PureLearnScripts.injectedJS
             .replacingOccurrences(of: "__PURELEARN_CSS__", with: css)
 
-        let script = WKUserScript(source: js, injectionTime: .atDocumentEnd, forMainFrameOnly: true)
+        // 关键：尽量早注入，便于抢先绑定 ended 监听（实现“播完暂停”拦截自动切集）。
+        let script = WKUserScript(
+            source: js, injectionTime: .atDocumentStart, forMainFrameOnly: true)
         userContent.addUserScript(script)
 
         config.userContentController = userContent
